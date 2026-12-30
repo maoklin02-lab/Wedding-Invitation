@@ -4,7 +4,13 @@
   "engines": {
     "node": "26.x"
   },
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o public/css/tailwind.css --minify"
+  },
   "dependencies": {
     "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
   }
 }
